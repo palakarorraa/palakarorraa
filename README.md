@@ -1,16 +1,37 @@
-## Hi there 👋
+Hi, I'm Palak Arora 👋
 
-<!--
-**palakarorraa/palakarorraa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student | Artificial Intelligence & Machine Learning
 
-Here are some ideas to get you started:
+I'm an AI & ML student passionate about Python, Machine Learning, and Data Science. I enjoy building practical projects and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technical Skills
+
+- Programming: Python, C++, SQL
+- Libraries: Pandas, NumPy, Matplotlib, Scikit-learn
+- Database: MySQL
+- Tools: Git, GitHub, VS Code, Jupyter Notebook
+- Core Concepts: Machine Learning, DBMS, OOPs, DSA
+
+🚀 My Projects
+
+- 💳 Credit Card Fraud Detection
+- 🏠 House Price Prediction
+- 📊 Real Estate Valuation Analytics
+- 🎟️ Advanced Ticket Booking System
+- 🤖 MLOps Anomaly Detection
+
+🌱 Currently Learning
+
+- Deep Learning
+- Artificial Intelligence
+- Data Structures & Algorithms
+- Model Deployment
+
+📫 Connect With Me
+
+- GitHub: "palakarorraa" (https://github.com/palakarorraa)
+- LinkedIn: Add your LinkedIn URL here
+
+💡 My Goal
+
+To become an AI/ML Engineer and build impactful real-world solutions.
